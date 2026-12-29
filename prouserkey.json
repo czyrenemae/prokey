@@ -553,8 +553,8 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "6",
-    "key": "reserve",
+    "device_id": "e5e77965c66d7ef5",
+    "key": "prokey",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
