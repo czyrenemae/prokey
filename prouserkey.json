@@ -658,15 +658,15 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "21",
-    "key": "reserve",
+    "device_id": "6c069f674e4f53ae",
+    "key": "emsy",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
-    "device_id": "22",
-    "key": "reserve",
+    "device_id": "d433614736c0fc8c",
+    "key": "antonio",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
