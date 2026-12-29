@@ -623,11 +623,11 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "16",
-    "key": "reserve",
+    "device_id": "3a7c698a7d948058",
+    "key": "canlas",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
-    "Notes": "TRIAL"
+    "Notes": "TRANSFER old"
   },
   {
     "device_id": "17",
