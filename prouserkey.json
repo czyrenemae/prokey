@@ -525,15 +525,15 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "2",
-    "key": "reserve",
+    "device_id": "a937bf44ed91feff",
+    "key": "cipriano",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
-    "device_id": "3",
-    "key": "reserve",
+    "device_id": "6e617525c2f12dc8",
+    "key": "blackhawk",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
