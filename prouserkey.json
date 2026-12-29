@@ -574,9 +574,9 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "9",
-    "key": "reserve",
-    "expirydate": "31-12-2027",
+    "device_id": "40a55c1f4fe8796d",
+    "key": "nobita",
+    "expirydate": "31-12-2028",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
