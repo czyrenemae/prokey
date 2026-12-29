@@ -651,8 +651,8 @@
     "Notes": "PAID TRANSFER"
   },
   {
-    "device_id": "20",
-    "key": "reserve",
+    "device_id": "b03c73995a4bef5b",
+    "key": "sherwin",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
