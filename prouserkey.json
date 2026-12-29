@@ -483,15 +483,15 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "14",
-    "key": "reserve",
+    "device_id": "d04002a8b6ee4d69",
+    "key": "kzyrax",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
-    "device_id": "15",
-    "key": "reserve",
+    "device_id": "76c1c8db8abd7bb9",
+    "key": "cortez",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
