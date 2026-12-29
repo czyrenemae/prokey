@@ -539,15 +539,15 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "4",
-    "key": "reserve",
+    "device_id": "5ad9d5f7b46ab25f",
+    "key": "satonero",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
-    "device_id": "5",
-    "key": "reserve",
+    "device_id": "1ec607891393a2fd",
+    "key": "dizon",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
