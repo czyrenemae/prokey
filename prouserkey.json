@@ -637,11 +637,11 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "18",
-    "key": "reserve",
+    "device_id": "916d1fb8c870f551",
+    "key": "tumbo",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
-    "Notes": "TRIAL"
+    "Notes": "PAID 100"
   },
   {
     "device_id": "19",
