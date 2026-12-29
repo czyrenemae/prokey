@@ -343,15 +343,15 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "55",
-    "key": "reserve",
+    "device_id": "0a8516327e0eca50",
+    "key": "marven",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
-    "device_id": "66",
-    "key": "reserve",
+    "device_id": "72546fe9d38ba695",
+    "key": "reynaldo",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
