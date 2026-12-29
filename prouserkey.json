@@ -936,6 +936,48 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
+  }
+  {
+    "device_id": "s",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "1",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "2",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "3",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "4",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
+  },
+  {
+    "device_id": "5",
+    "key": "reserve",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "TRIAL"
   },
   
 ]
