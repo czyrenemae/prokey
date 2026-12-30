@@ -182,6 +182,34 @@
     "Notes": "PAID 100 transfer"
   },
   {
+    "device_id": "0a8516327e0eca50",
+    "key": "marven",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
+    "device_id": "6e617525c2f12dc8",
+    "key": "cipriano",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
+    "device_id": "4ff147c2084c518e",
+    "key": "denggoy",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
+    "device_id": "8ea010a630af222f",
+    "key": "coyno",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2024",
@@ -334,13 +362,6 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
-  },
-  {
-    "device_id": "0a8516327e0eca50",
-    "key": "marven",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 200"
   },
   {
     "device_id": "72546fe9d38ba695",
@@ -519,13 +540,6 @@
   },
   {
     "device_id": "6e617525c2f12dc8",
-    "key": "cipriano",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 200"
-  },
-  {
-    "device_id": "6e617525c2f12dc8",
     "key": "blackhawk",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
@@ -602,13 +616,6 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "4ff147c2084c518e",
-    "key": "denggoy",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 200"
-  },
-  {
     "device_id": "f45282bf21e2b1e3",
     "key": "nargipad",
     "expirydate": "31-12-2027",
@@ -646,364 +653,357 @@
   {
     "device_id": "b03c73995a4bef5b",
     "key": "sherwin",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "6c069f674e4f53ae",
     "key": "emsy",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "d433614736c0fc8c",
     "key": "antonio",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "74f52748d8fe7e82",
     "key": "sagal",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "95be17cb0bda13d5",
     "key": "andrew",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "cbfc27c65db041fd",
     "key": "aloguin",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "07dd795d720e57ab",
     "key": "bronzd",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "b6065eca3a2e653e",
     "key": "hannilabs",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "49359b3a6c2785cd",
     "key": "walangkwarta",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "876dc43506a85ece",
     "key": "santos",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "29f433d0283904d7",
     "key": "vince",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "cbb971547c896474",
     "key": "macmac",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "d04002a8b6ee4d69",
     "key": "michael",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "0bb4692106688a9f",
     "key": "fbpow",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "dae8824077145603",
     "key": "pactor",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "e3c6ff6e851a2528",
     "key": "djlolong",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "540ca8f011095e13",
     "key": "boyblaso",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "d34c6e5f2d812894",
     "key": "rosas",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
-    "device_id": "8ea010a630af222f",
-    "key": "coyno",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "PAID 200"
-  },
-  {
     "device_id": "dae8824077145603",
     "key": "geof",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "b4d7e58b2e94f275",
     "key": "probon",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "0bb4692106688a9f",
     "key": "benny",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "876dc43506a85ece",
     "key": "renedelos",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "49359b3a6c2785cd",
     "key": "carling",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "cfa33329b6f4cb63",
     "key": "labong",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "238965c08153b3ec",
     "key": "beejee",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "166dab71fd1a0c28",
     "key": "calizo",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "16d29598ae44d29d",
     "key": "sanchez",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "3813eb2b603578d5",
     "key": "kenzou",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "553d270d4edd3694",
     "key": "esteves",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "cf2640b990f37de9",
     "key": "muyco",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "eaaa20c45358e29b",
     "key": "jayjay",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "8fe929fa66c27958",
     "key": "abalos",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "7d66d176ee269182",
     "key": "misteryos",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "d1eb5ba3c42ddcf1",
     "key": "napoles",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "338443aacd215e7f",
     "key": "julito",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "4a1d3908d9a1d120",
     "key": "charlie",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "f703a1a6f50ac708",
     "key": "lopinlop",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "00592a6041da0ccf",
     "key": "rolandpro",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "1a4692fc0aac2dc9",
     "key": "dennis",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "00592a6041da0ccf",
     "key": "landz",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "5b2ed4b3bdc2437a",
     "key": "omisoz",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "73650a9d3f74146f",
     "key": "jemz",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "c3cb1b8a06404670",
     "key": "hibaya",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "af465d16de6d2b33",
     "key": "onayab",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "15843e649f7f5a23",
     "key": "bobby",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "c492f2344077afc9",
     "key": "vivero",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "5992108aa22b84b9",
     "key": "alvinsn",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "5992108aa22b84b9",
     "key": "nobady",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "7839627de8032f2e",
     "key": "sartagoda",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "d4cb434fd0f14ef8",
     "key": "jayprokey",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
   {
     "device_id": "4e7a1d42418dde40",
     "key": "himorda",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
