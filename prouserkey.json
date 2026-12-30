@@ -1,7 +1,7 @@
 [
   {
     "device_id": "77f4fba71e98275f",
-    "key": "pro",
+    "key": "PRO",
     "expirydate": "31-12-2030",
         "Allowoffline": true,
     "Notes": "mine"
@@ -945,8 +945,8 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "2",
-    "key": "reserve",
+    "device_id": "c3cb1b8a06404670",
+    "key": "hibaya",
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
