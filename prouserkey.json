@@ -1125,6 +1125,202 @@
     "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
-  }
+  },
+  {
+   "device_id": "TRIAL_SLOT_1",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_2",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_3",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_4",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_5",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_6",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_7",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+   "device_id": "TRIAL_SLOT_8",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_9",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_10",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_11",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_12",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_13",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_14",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+   "device_id": "TRIAL_SLOT_15",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT16",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_17",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_18",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_19",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_20",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_21",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+   "device_id": "TRIAL_SLOT_22",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_23",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_24",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_25",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_26",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+},
+  {
+    "device_id": "TRIAL_SLOT_27",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+  },
+{
+   "device_id": "TRIAL_SLOT_28",
+  "key": "reserve",
+  "expirydate": "31-12-2030",
+  "Allowoffline": true,
+  "Notes": "TRIAL"
+}
   
 ]
