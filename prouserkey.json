@@ -252,6 +252,20 @@
     "Notes": "PAID TRANSFER old"
   },
   {
+    "device_id": "916d1fb8c870f551",
+    "key": "tumbo",
+    "expirydate": "31-12-2029",
+    "Allowoffline": true,
+    "Notes": "PAID 100"
+  },
+  {
+    "device_id": "cfa33329b6f4cb63",
+    "key": "labong",
+    "expirydate": "31-12-2029",
+    "Allowoffline": true,
+    "Notes": "PAID"
+  },
+  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2024",
@@ -644,13 +658,6 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "916d1fb8c870f551",
-    "key": "tumbo",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "PAID 100"
-  },
-  {
     "device_id": "b03c73995a4bef5b",
     "key": "sherwin",
     "expirydate": "31-12-2024",
@@ -810,13 +817,6 @@
     "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
-  },
-  {
-    "device_id": "cfa33329b6f4cb63",
-    "key": "labong",
-    "expirydate": "31-12-2029",
-    "Allowoffline": true,
-    "Notes": "PAID"
   },
   {
     "device_id": "238965c08153b3ec",
