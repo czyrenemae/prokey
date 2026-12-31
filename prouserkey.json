@@ -259,6 +259,13 @@
     "Notes": "PAID"
   },
   {
+    "device_id": "238965c08153b3ec",
+    "key": "beejee",
+    "expirydate": "31-12-2030",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
     "expirydate": "31-12-2024",
@@ -807,13 +814,6 @@
   {
     "device_id": "49359b3a6c2785cd",
     "key": "carling",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
-    "device_id": "238965c08153b3ec",
-    "key": "beejee",
     "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
