@@ -231,13 +231,6 @@
     "Notes": "PAID 200 TRANSFER"
   },
   {
-    "device_id": "616c6e372c31504c",
-    "key": "visca",
-    "expirydate": "31-12-2030",
-    "Allowoffline": true,
-    "Notes": "PAID 300 PRO"
-  },
-  {
     "device_id": "e5e77965c66d7ef5",
     "key": "prokey",
     "expirydate": "31-12-2024",
