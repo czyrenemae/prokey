@@ -224,11 +224,32 @@
     "Notes": "PAID OLD CLIENT"
   },
   {
+    "device_id": "33c37a48087a10a2",
+    "key": "rudydan",
+    "expirydate": "31-12-2030",
+    "Allowoffline": true,
+    "Notes": "PAID 200 TRANSFER"
+  },
+  {
     "device_id": "616c6e372c31504c",
     "key": "visca",
-    "expirydate": "31-12-2027",
+    "expirydate": "31-12-2030",
     "Allowoffline": true,
-    "Notes": "TRIAL"
+    "Notes": "PAID 300 PRO"
+  },
+  {
+    "device_id": "e5e77965c66d7ef5",
+    "key": "prokey",
+    "expirydate": "31-12-2024",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
+    "device_id": "3a7c698a7d948058",
+    "key": "canlas",
+    "expirydate": "31-12-2029",
+    "Allowoffline": true,
+    "Notes": "PAID TRANSFER old"
   },
   {
     "device_id": "5f8e1981fd91bf39",
@@ -560,13 +581,6 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "e5e77965c66d7ef5",
-    "key": "prokey",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "PAID 200"
-  },
-  {
     "device_id": "5b9a2483517c30c6",
     "key": "domingo",
     "expirydate": "31-12-2024",
@@ -623,13 +637,6 @@
     "Notes": "TRIAL"
   },
   {
-    "device_id": "3a7c698a7d948058",
-    "key": "canlas",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "TRANSFER old"
-  },
-  {
     "device_id": "d433614736c0fc8c",
     "key": "anthony",
     "expirydate": "31-12-2024",
@@ -642,13 +649,6 @@
     "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "PAID 100"
-  },
-  {
-    "device_id": "33c37a48087a10a2",
-    "key": "rudydan",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "PAID TRANSFER"
   },
   {
     "device_id": "b03c73995a4bef5b",
