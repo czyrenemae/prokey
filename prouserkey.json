@@ -266,15 +266,15 @@
     "Notes": "PAID 200"
   },
   {
-    "device_id": "5f8e1981fd91bf39",
-    "key": "pogiytofficial",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
     "device_id": "2f11be8c8c822015",
     "key": "jamesyap",
+    "expirydate": "31-12-2028",
+    "Allowoffline": true,
+    "Notes": "PAID"
+  },
+  {
+    "device_id": "5f8e1981fd91bf39",
+    "key": "pogiytofficial",
     "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
