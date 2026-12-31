@@ -814,9 +814,9 @@
   {
     "device_id": "cfa33329b6f4cb63",
     "key": "labong",
-    "expirydate": "31-12-2024",
+    "expirydate": "31-12-2029",
     "Allowoffline": true,
-    "Notes": "TRIAL"
+    "Notes": "PAID"
   },
   {
     "device_id": "238965c08153b3ec",
