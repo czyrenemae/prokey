@@ -265,6 +265,20 @@
     "Allowoffline": true,
     "Notes": "PAID"
   },
+    {
+    "device_id": "da9ec7b4d02ffaa2",
+    "key": "wenlex",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
+  {
+    "device_id": "a45e29059e50a695",
+    "key": "wenlex2",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true,
+    "Notes": "PAID 200"
+  },
   {
     "device_id": "5f8e1981fd91bf39",
     "key": "pogiytofficial",
@@ -990,20 +1004,6 @@
     "device_id": "4e7a1d42418dde40",
     "key": "himorda",
     "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
-    "device_id": "da9ec7b4d02ffaa2",
-    "key": "wenlex",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
-    "device_id": "a45e29059e50a695",
-    "key": "wenlex2",
-    "expirydate": "31-12-2027",
     "Allowoffline": true,
     "Notes": "TRIAL"
   },
