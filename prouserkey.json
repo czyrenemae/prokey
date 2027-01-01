@@ -105,13 +105,6 @@
     "Notes": "PAID 100"
   },
   {
-    "device_id": "8f0629420024ab36",
-    "key": "pricedump",
-    "expirydate": "31-12-2028",
-        "Allowoffline": true,
-    "Notes": "PAID 100"
-  },
-  {
     "device_id": "35ebaff3fef234da",
     "key": "regidor",
     "expirydate": "31-12-2027",
@@ -264,6 +257,13 @@
     "expirydate": "31-12-2028",
     "Allowoffline": true,
     "Notes": "PAID"
+  },
+  {
+    "device_id": "8f0629420024ab36",
+    "key": "pricedump",
+    "expirydate": "31-12-2028",
+        "Allowoffline": true,
+    "Notes": "PAID 100"
   },
     {
     "device_id": "da9ec7b4d02ffaa2",
