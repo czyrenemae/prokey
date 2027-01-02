@@ -273,9 +273,9 @@
     "Notes": "PAID 200"
   },
   {
-    "device_id": "a45e29059e50a695",
-    "key": "wenlex2",
-    "expirydate": "31-12-2027",
+    "device_id": "166dab71fd1a0c28",
+    "key": "calizo",
+    "expirydate": "31-12-2029",
     "Allowoffline": true,
     "Notes": "PAID 200"
   },
@@ -485,13 +485,6 @@
   {
     "device_id": "34988097d5ce6362",
     "key": "admiral",
-    "expirydate": "31-12-2024",
-    "Allowoffline": true,
-    "Notes": "TRIAL"
-  },
-  {
-    "device_id": "36e45fd230782f97",
-    "key": "technicus",
     "expirydate": "31-12-2024",
     "Allowoffline": true,
     "Notes": "TRIAL"
